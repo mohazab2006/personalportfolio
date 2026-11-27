@@ -274,14 +274,14 @@ export const PROJECTS: Project[] = [
 // Work Experience
 export const EXPERIENCE: ExperienceItem[] = [
   {
-    role: 'Co-op — Winter 2027 (Incoming)',
+    role: 'Incoming Developer — Co-op, Winter 2027',
     org: 'RBC (Royal Bank of Canada)',
     dates: 'January 2027 – April 2027 (Expected)',
     bullets: [
-      'Incoming co-op for the Winter 2027 term at RBC in Toronto, Ontario.',
+      'Incoming Developer co-op on the Mobile Dev team at RBC in Toronto, Ontario.',
       'Starting January 2027; four-month term expected to run through April 2027.',
     ],
-    tags: ['Toronto, ON', 'Co-op', 'Winter 2027', 'Upcoming'],
+    tags: ['Toronto, ON', 'Mobile Dev', 'Co-op', 'Winter 2027', 'Upcoming'],
     logo: '/logos/rbc.png',
     upcoming: true,
   },
